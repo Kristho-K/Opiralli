@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+kasutajad.json
+test_*.json
+.venv/
