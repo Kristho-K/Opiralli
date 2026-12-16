@@ -1,9 +1,11 @@
-# Projekt: Õpiralli
-# Autorid: Kristho Kaldmaa ja Rasmus Zirel
-# Fail: Andmete laadimine ja salvestamine
-# Abivahendid: Tehisaru kasutatud JSON-failide
-# käsitlemise mõistmiseks ja koodi kontrollimiseks.
-# Täpsem kirjeldus Moodle'i esituses.
+"""
+Projekt: Õpiralli
+Autorid: Kristho Kaldmaa ja Rasmus Zirel
+Fail: Andmete laadimine ja salvestamine
+Abivahendid: Tehisaru abi kasutatud JSON-failide
+käsitlemise mõistmiseks ja koodi kontrollimiseks.
+Täpsem kirjeldus Moodle'i esituses.
+"""
 
 import json
 

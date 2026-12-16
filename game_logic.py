@@ -1,9 +1,11 @@
-# Projekt: Õpiralli
-# Autorid: Kristho Kaldmaa ja Rasmus Zirel
-# Fail: Mänguloogika
-# Abivahendid: Tehisaru kasutatud funktsioonide
-# koostamisel, täiustamisel ja kontrollimisel.
-# Täpsem kirjeldus Moodle'i esituses.
+"""
+Projekt: Õpiralli
+Autorid: Kristho Kaldmaa ja Rasmus Zirel
+Fail: Mänguloogika
+Abivahendid: Tehisaru abi kasutatud funktsioonide
+koostamisel, täiustamisel ja kontrollimisel.
+Täpsem kirjeldus Moodle'i esituses.
+"""
 
 from datetime import datetime
 

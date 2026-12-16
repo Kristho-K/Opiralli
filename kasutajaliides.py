@@ -1,10 +1,11 @@
-# Projekt: Õpiralli
-# Autorid: Kristho Kaldmaa ja Rasmus Zirel
-# Fail: Graafiline kasutajaliides
-# Abivahendid: Tehisaru kasutatud Tkinteri edetabeli
-# ja edenemisriba loomisel ning täiustamisel.
-# Täpsem kirjeldus Moodle'i esituses.
-
+"""
+Projekt: Õpiralli
+Autorid: Kristho Kaldmaa ja Rasmus Zirel
+Fail: Graafiline kasutajaliides
+Abivahendid: Tehisaru abi kasutatud Tkinteri edetabeli
+ja edenemisriba loomisel ning täiustamisel.
+Täpsem kirjeldus Moodle'i esituses.
+"""
 import tkinter as tk
 from tkinter import ttk, messagebox
 from datetime import datetime
